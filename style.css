@@ -1,0 +1,112 @@
+body {
+    margin: 0;
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #ffffff;
+}
+
+.mainbox {
+    position: relative;
+    width: 500px;
+    height: 500px;
+}
+
+.mainbox .top{
+    text-align: center;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+    /* font-size: 24px; */
+    /* margin-bottom: 20px; */
+}
+
+.globe {
+    position: absolute;
+    width: 180px;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.main {
+    position: absolute;
+    width: 150px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 15px;
+    line-height: 1.1;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.main span {
+    /* display: block; */
+    font-size: 12px;
+    color: #555;
+    font-weight: normal;
+}
+
+.main a {
+    color: #3366cc;
+    text-decoration: none;
+    /* padding: 10px; */
+}
+
+.globe img {
+    width: 100%;
+}
+
+.lang1 { top: 140px; left: 30px; }
+.lang2 { top: 140px; left: 290px; }
+.lang3 { top: 190px; left: 15px; }
+.lang4 { top: 190px; left: 330px; }
+.lang5 { top: 240px; left: 5px; }
+.lang6 { top: 240px; left: 350px; }
+.lang7 { top: 290px; left: 15px; }
+.lang8 { top: 290px; left: 350px; }
+.lang9 { top: 330px; left: 30px; }
+.lang10 { top: 330px; left: 330px; }
+
+.last {
+    position: absolute;
+    justify-content: center;
+    align-items: center;
+    top: 550px;
+    left: 390px;
+    transform: translateX(-50%);
+    display: flex;
+}
+
+.text {
+    width: 220px;
+    padding: 10px 12px;
+    border: 1px solid #a2a9b1;
+    border-radius: 2px;
+    font-size: 14px;
+    outline: none;
+}
+
+.search {
+    padding: 10px 16px;
+    background: #36c;
+    color: white;
+    border: none;
+    border-radius: 2px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+.search:hover {
+    background: #2a4b8d;
+}
+
+.text:focus {
+    border-color: #36c;
+    box-shadow: 0 0 3px rgba(51, 102, 204, 0.5);
+}
+
+.search:hover {
+    background: #2a4b8d;
+}
