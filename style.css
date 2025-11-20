@@ -25,6 +25,8 @@ body {
 
 .globe {
     position: absolute;
+    align-items: center;
+    justify-content: center;
     width: 180px;
     left: 50%;
     top: 50%;
@@ -70,11 +72,11 @@ body {
 .lang10 { top: 330px; left: 330px; }
 
 .last {
-    position: absolute;
+    position: relative;
     justify-content: center;
     align-items: center;
-    top: 550px;
-    left: 390px;
+    top: 170px;
+    left: -220px;
     transform: translateX(-50%);
     display: flex;
 }
